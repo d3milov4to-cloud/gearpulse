@@ -1,0 +1,72 @@
+# GearPulse.io - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Scraping
+scrapy==2.11.0
+beautifulsoup4==4.12.2
+selenium==4.15.2
+lxml==4.9.3
+fake-useragent==1.4.0
+
+# Async HTTP
+aiohttp==3.9.1
+httpx==0.25.2
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.13.0
+
+# AI/ML
+openai==1.6.1
+anthropic==0.7.7
+
+# API Framework
+fastapi==0.105.0
+uvicorn[standard]==0.25.0
+pydantic==2.5.2
+
+# Utilities
+python-slugify==8.0.1
+jinja2==3.1.2
+python-dotenv==1.0.0
+backoff==2.2.1
+requests==2.31.0
+
+# Image Processing
+Pillow==10.1.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Monitoring & Logging
+sentry-sdk==1.39.1
+python-json-logger==2.0.7
+
+# Testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Code Quality (optional)
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
+
+# Social Media APIs (for notifications)
+tweepy==4.14.0  # Twitter
+praw==7.7.1     # Reddit
+
+# Email
+sendgrid==6.11.0
+
+# Proxies & Anti-Detection
+cloudscraper==1.2.71
+undetected-chromedriver==3.5.4
+
+# Caching
+redis==5.0.1
+
+# Task Queue (if needed)
+celery==5.3.4
